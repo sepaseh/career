@@ -26,7 +26,7 @@ This is the source of truth for the intended English LinkedIn profile. Its struc
 
 I am a senior software engineer with nearly two decades in software development. I started in web development and grew into frontend architecture, requirements analysis, solution design and technical leadership. I have built tools for developers and used schemas to make application behavior configurable.
 
-For nearly a year, I have been building software with AI coding assistants. I turn project requirements and lessons from implementation into reusable instructions for assistants, repository guidance and workflows for reviewing and validating changes.
+As my work has evolved, I have integrated AI coding assistants into my software development process. I turn project requirements and lessons from implementation into reusable instructions for assistants, repository guidance and workflows for reviewing and validating changes.
 
 I have applied this in client work by writing development and testing guidance for coding assistants, working with executable API collections and setting up automated tests and continuous integration. I have also designed a process for tracing service fixes from issue to pull request.
 

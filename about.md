@@ -28,6 +28,6 @@ I work with customers, product teams and backend engineers to understand how wor
 
 ## AI-Assisted Engineering
 
-For nearly a year, I have been building software with AI coding assistants. My focus is making the knowledge from that work available on the next task. I translate requirements and project decisions into guidance that helps assistants locate relevant code, understand the project's rules and verify changes. I write reusable instructions for recurring tasks such as reviewing a pull request or validating a change.
+As my work has evolved, I have integrated AI coding assistants into my software development process. My focus is making the knowledge from that work available on the next task. I translate requirements and project decisions into guidance that helps assistants locate relevant code, understand the project's rules and verify changes. I write reusable instructions for recurring tasks such as reviewing a pull request or validating a change.
 
 In client work, I have written development and testing guidance for coding assistants, worked with executable API collections and set up automated tests and continuous integration. I have also designed a process for tracking service issues from their initial report through the pull requests that address them.
