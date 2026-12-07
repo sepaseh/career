@@ -16,7 +16,7 @@ Website: [sepaseh.vercel.app](https://sepaseh.vercel.app/)
 
 ---
 
-I am a senior software engineer with nearly two decades in software development. My work spans frontend architecture, requirements analysis, solution design and technical leadership. For nearly a year, I have been building software with AI coding assistants and turning project knowledge into reusable instructions, repository guidance and ways to verify changes through automated tests and code review.
+I am a senior software engineer with nearly two decades in software development. My work spans frontend architecture, requirements analysis, solution design and technical leadership. As my work has evolved, I have integrated AI coding assistants into my software development process. I turn project knowledge into reusable instructions, repository guidance and ways to verify changes through automated tests and code review.
 
 ---
 
