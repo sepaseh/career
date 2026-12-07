@@ -57,8 +57,6 @@ The project therefore evolved from building a secure wallet into establishing th
 - Designed and implemented dynamic forms based on JSON Schema so compatible automations could be introduced without changing shared interface code or releasing a new frontend version. Some applications retained specialized forms.
 - The developer portal covers registration and approval, while the marketplace consumes application recipes and renders configuration forms. These extension and integration requirements were a substantial part of the engineering work alongside the wallet itself.
 
-[Developer portal](https://github.com/vultisig/developer-portal) · [App marketplace](https://github.com/vultisig/app-marketplace)
-
 ---
 
 ## Technology Stack
